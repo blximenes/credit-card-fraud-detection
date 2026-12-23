@@ -121,7 +121,7 @@ de undersampling, oversampling e novos hiperparâmetros.
 
 ## Notebook
 
-[Visualizar notebook completo](credit_card_fraud_detection.ipynb)
+[[Visualizar notebook completo](https://colab.research.google.com/drive/1Upr8rpnSyfZeWYu_ZvuabUlSFaXoiGgW?usp=sharing)](credit_card_fraud_detection.ipynb)
 
 ## Autora
 
